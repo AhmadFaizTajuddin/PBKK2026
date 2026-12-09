@@ -1,11 +1,8 @@
-# Tugas Minggu 9: Pengenalan Framework CodeIgniter
+# Tugas Pertemuan 9: Pengenalan Framework CodeIgniter
 
-- **Mata Kuliah:** Pemrograman Berbasis Kerangka Kerja (PBKK)
-- **Nama:** Agil Lukman Hakim Muchdi
-- **NRP/Angkatan:** 5025241037/2024
-- **Program Studi:** Teknik Informatika, Institut Teknologi Sepuluh Nopember
-- **Materi:** [PBKK-2 Pengenalan Framework Code Igniter](https://fajarbaskoro.blogspot.com/2019/02/pbkk-2-pengenalan-framework-code-igniter.html)
-- **Framework:** CodeIgniter 4.7.6 (PHP 8.2+, pola MVC)
+| Nama | NRP | Kelas |
+| --- | --- | --- |
+| Ahmad Faiz Tajuddin | 5025231291 | PBKK D |
 
 ---
 
