@@ -1,9 +1,6 @@
 # Laporan Praktikum: Student Management System dengan C# WPF (MVVM + SQL Server)
 
-- **Mata Kuliah:** NET Programming dengan C#
-- **Nama:** Agil Lukman Hakim Muchdi
-- **NRP/Angkatan:** 5025241037/2024
-- **Program Studi:** Teknik Informatika, ITS
+
 
 ---
 
