@@ -1,6 +1,8 @@
 # Laporan Praktikum: Student Management System dengan C# WPF (MVVM + SQL Server)
 
-
+| Name           | NRP        | Kelas     |
+| :---:       | :---:     | :----------: |
+| Ahmad Faiz Tajuddin | 5025231291 | PBKK D |
 
 ---
 
