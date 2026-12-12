@@ -1,14 +1,12 @@
 # Laravel – Hello World
 
-**Tugas Pertemuan 13**
-
 | | |
 | :-- | :-- |
-| Mata kuliah | Pemrograman Berbasis Kerangka Kerja (PBKK) |
+| Mata kuliah | Pemrograman Berbasis Kerangka Kerja |
 | Pertemuan | 13 |
 | Framework | Laravel |
-| Nama | Andie Azril Alfrianto |
-| NRP | 5025241054 |
+| Nama | Ahmad Faiz Tajuddin |
+| NRP | 5025231291 |
 
 ## Penjelasan tugas
 
