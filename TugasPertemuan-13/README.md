@@ -1,8 +1,7 @@
 # Laravel – Hello World
 
-| | |
-| --- | --- |
 | Mata kuliah | Pemrograman Berbasis Kerangka Kerja |
+| --- | --- |
 | Pertemuan | 13 |
 | Framework | Laravel |
 | Nama | Ahmad Faiz Tajuddin |
