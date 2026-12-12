@@ -1,10 +1,8 @@
 # TIKETIN
 
-| | |
-| :-- | :-- |
-| Nama | Andie Azril Alfrianto |
-| NRP | 5025241054 |
-| Kelas | PBKK D |
+| Nama | NRP | Kelas |
+| --- | --- | --- |
+| Ahmad Faiz Tajuddin | 5025231291 | PBKK D |
 
 Proyek ini merupakan implementasi CodeIgniter dari mata kuliah **Pemrograman Berbasis Kerangka Kerja (PBKK)**.
 
