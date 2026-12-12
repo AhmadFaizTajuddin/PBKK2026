@@ -1,11 +1,8 @@
 # Laporan Tugas Minggu 10: Fungsi Router dan Controller
 
-- **Mata Kuliah:** Pemrograman Berbasis Kerangka Kerja (PBKK)
-- **Nama:** Agil Lukman Hakim Muchdi
-- **NRP/Angkatan:** 5025241037/2024
-- **Program Studi:** Teknik Informatika, Institut Teknologi Sepuluh Nopember
-- **Materi:** PBKK-2-2 Fungsi Router dan Controller
-- **Referensi contoh:** [Petani Kode – CodeIgniter MVC (CI 3)](https://www.petanikode.com/codeigniter-mvc/) · [Petani Kode – Controller CodeIgniter 4](https://www.petanikode.com/codeigniter4-controller/)
+| Nama | NRP | Kelas |
+| --- | --- | --- |
+| Ahmad Faiz Tajuddin | 5025231291 | PBKK D |
 
 ---
 
