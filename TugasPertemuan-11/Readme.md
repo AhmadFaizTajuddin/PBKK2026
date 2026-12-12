@@ -1,11 +1,8 @@
 # Laporan Tugas Minggu 11: Authentication System CodeIgniter 4 (ShopEase)
 
-- **Mata Kuliah:** Pemrograman Berbasis Kerangka Kerja (PBKK)
-- **Nama:** Agil Lukman Hakim Muchdi
-- **NRP/Angkatan:** 5025241037/2024
-- **Program Studi:** Teknik Informatika, Institut Teknologi Sepuluh Nopember
-- **Materi:** Hands-On Lab – *Authentication System menggunakan CodeIgniter 4* (studi kasus **ShopEase Online Store**)
-- **Framework:** CodeIgniter 4.7.6 · PHP 8.2+ · SQLite / MySQL (`db_shopease`) · Bootstrap 5
+| Nama | NRP | Kelas  |
+| --- | --- | --- |
+| Ahmad Faiz Tajuddin | 5025231291 | PBKK D |
 
 ---
 
