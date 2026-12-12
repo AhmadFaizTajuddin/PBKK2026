@@ -1,6 +1,6 @@
 # Laporan Tugas Minggu 11: Authentication System CodeIgniter 4 (ShopEase)
 
-| Nama | NRP | Kelas|
+| Nama | NRP | Kelas |
 | --- | --- | --- |
 | Ahmad Faiz Tajuddin | 5025231291 | PBKK D |
 
