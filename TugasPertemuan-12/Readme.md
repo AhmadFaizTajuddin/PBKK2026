@@ -1,11 +1,8 @@
 # Laporan Tugas Minggu 12: CRUD (Create, Read, Update, Delete) CodeIgniter 4 (ShopEase)
 
-- **Mata Kuliah:** Pemrograman Berbasis Kerangka Kerja (PBKK)
-- **Nama:** Agil Lukman Hakim Muchdi
-- **NRP/Angkatan:** 5025241037/2024
-- **Program Studi:** Teknik Informatika, Institut Teknologi Sepuluh Nopember
-- **Materi:** **CRUD** (*Create, Read, Update, Delete*) pada CodeIgniter 4, studi kasus **Product Management ShopEase**. Melanjutkan *Authentication System* dari Tugas Minggu 11, sehingga setiap operasi CRUD wajib login dan dibatasi sesuai role.
-- **Framework:** CodeIgniter 4.7.6 · PHP 8.2+ · SQLite / MySQL (`db_shopease`) · Bootstrap 5
+| Nama | NRP | Kelas |
+| --- | --- | --- |
+| Ahmad Faiz Tajuddin | 5025231291 | PBKK D |
 
 ---
 
