@@ -1,5 +1,6 @@
 # Laravel – Hello World
 
+| | |
 | --- | --- |
 | Mata kuliah | Pemrograman Berbasis Kerangka Kerja |
 | Pertemuan | 13 |
